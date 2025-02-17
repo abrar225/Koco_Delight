@@ -1,2 +1,3 @@
 # Koco_Delight
 Chocolate made with love...
+- [2025-02-17T22:22:47] docs(readme): improve documentation notes and usage guidelines
