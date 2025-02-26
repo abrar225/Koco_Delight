@@ -1,1 +1,2 @@
 - [2025-01-25T16:02:43] fix: resolve minor edge cases in configuration parsing
+- [2025-02-26T13:44:24] fix: resolve minor edge cases in configuration parsing
