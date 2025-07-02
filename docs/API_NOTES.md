@@ -1,0 +1,1 @@
+- [2025-07-02T10:27:26] docs: update API references and integration details
