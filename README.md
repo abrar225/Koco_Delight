@@ -3,3 +3,4 @@ Chocolate made with love...
 - [2025-02-17T22:22:47] docs(readme): improve documentation notes and usage guidelines
 - [2025-05-02T16:50:55] docs(readme): improve documentation notes and usage guidelines
 - [2025-05-28T09:32:59] docs(readme): improve documentation notes and usage guidelines
+- [2025-07-29T19:38:03] docs(readme): improve documentation notes and usage guidelines
