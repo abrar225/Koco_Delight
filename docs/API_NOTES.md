@@ -1,2 +1,3 @@
 - [2025-07-02T10:27:26] docs: update API references and integration details
 - [2025-09-02T10:52:55] docs: update API references and integration details
+- [2025-09-15T16:14:58] docs: update API references and integration details
