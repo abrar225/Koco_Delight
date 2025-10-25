@@ -8,3 +8,4 @@
 - [2025-08-15T12:22:40] fix: resolve minor edge cases in configuration parsing
 - [2025-09-02T10:28:45] fix: resolve minor edge cases in configuration parsing
 - [2025-09-12T22:03:20] fix: resolve minor edge cases in configuration parsing
+- [2025-10-25T14:32:23] fix: resolve minor edge cases in configuration parsing
