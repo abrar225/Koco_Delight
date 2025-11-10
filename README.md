@@ -5,3 +5,4 @@ Chocolate made with love...
 - [2025-05-28T09:32:59] docs(readme): improve documentation notes and usage guidelines
 - [2025-07-29T19:38:03] docs(readme): improve documentation notes and usage guidelines
 - [2025-08-20T13:08:12] style: enhance README formatting and badge definitions
+- [2025-11-10T13:20:27] style: enhance README formatting and badge definitions
