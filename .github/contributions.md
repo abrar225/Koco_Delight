@@ -8,3 +8,4 @@
 - [2025-09-04T18:55:20] refactor: clean up internal module structure and comments
 - [2025-09-17T11:21:03] refactor: clean up internal module structure and comments
 - [2025-11-03T13:34:57] chore: update contribution activity and project metrics
+- [2025-12-10T11:53:42] refactor: clean up internal module structure and comments
