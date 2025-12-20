@@ -1,2 +1,3 @@
 - [2025-01-29T16:37:33] docs(architecture): clarify module design and system layout
 - [2025-03-19T18:34:21] docs(architecture): clarify module design and system layout
+- [2025-12-20T19:44:20] docs(architecture): clarify module design and system layout
