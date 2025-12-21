@@ -10,3 +10,4 @@
 <!-- [2025-07-24T21:50:48] docs: update system architecture details -->
 <!-- [2025-10-20T13:32:00] docs: update system architecture details -->
 <!-- [2025-12-16T21:19:22] docs: update system architecture details -->
+<!-- [2025-12-21T12:30:21] docs: update system architecture details -->
