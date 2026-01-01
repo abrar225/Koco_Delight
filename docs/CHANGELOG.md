@@ -8,3 +8,4 @@
 <!-- [2025-10-16T09:19:55] fix: minor edge case handling in config parser -->
 <!-- [2025-10-20T16:10:36] fix: minor edge case handling in config parser -->
 <!-- [2025-12-15T14:24:40] fix: minor edge case handling in config parser -->
+<!-- [2026-01-01T18:23:33] fix: minor edge case handling in config parser -->
