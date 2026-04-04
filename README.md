@@ -10,3 +10,4 @@ Chocolate made with love...
 <!-- [2026-01-15T13:30:21] docs(readme): update project documentation and overview -->
 <!-- [2026-02-16T22:43:07] style: improve formatting and badge alignment -->
 <!-- [2026-03-29T11:32:11] style: improve formatting and badge alignment -->
+<!-- [2026-04-04T20:23:58] docs(readme): update project documentation and overview -->
