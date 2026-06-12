@@ -21,3 +21,4 @@
 <!-- [2026-05-27T14:41:59] docs(changelog): update version release notes -->
 <!-- [2026-05-27T16:17:24] fix: minor edge case handling in config parser -->
 <!-- [2026-06-12T17:24:00] docs(changelog): update version release notes -->
+<!-- [2026-06-12T18:17:46] docs(changelog): update version release notes -->
