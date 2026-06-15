@@ -13,3 +13,4 @@
 <!-- [2025-12-21T12:30:21] docs: update system architecture details -->
 <!-- [2026-03-25T22:04:07] docs: update system architecture details -->
 <!-- [2026-05-19T15:29:43] docs: update system architecture details -->
+<!-- [2026-06-15T11:55:11] docs: update system architecture details -->
