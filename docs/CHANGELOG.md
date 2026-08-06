@@ -28,3 +28,4 @@
 <!-- [2026-07-22T20:11:38] fix: minor edge case handling in config parser -->
 <!-- [2026-07-30T14:52:22] fix: minor edge case handling in config parser -->
 <!-- [2026-08-01T21:12:06] fix: minor edge case handling in config parser -->
+<!-- [2026-08-06T14:53:01] fix: minor edge case handling in config parser -->
