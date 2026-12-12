@@ -1,4 +1,6 @@
-# Koco Delight
+<img src=".github/project-cover.svg" width="100%" alt="Koco Delight · An artisan chocolate catalog with an admin workspace.">
+
+[Storefront](index.html) · [Catalog logic](script.js) · [Admin](admin.html)
 
 An artisan chocolate storefront built with HTML, CSS and JavaScript. The customer catalog and administration screens share a Firebase integration.
 
